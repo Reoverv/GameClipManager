@@ -1,0 +1,9 @@
+<RCC>
+    <qresource prefix="/Resources">
+        <file>pause.svg</file>
+        <file>play.svg</file>
+        <file alias="JetbrainsBold">JetBrainsMonoNerdFont-Bold.ttf</file>
+        <file alias="JetbrainsRegular">JetBrainsMonoNerdFont-Regular.ttf</file>
+        <file alias="JetbrainsMedium">JetBrainsMonoNerdFont-Medium.ttf</file>
+    </qresource>
+</RCC>
